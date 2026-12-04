@@ -1,0 +1,122 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[ngerman]{babel}
+\usepackage{lmodern}
+\usepackage[margin=22mm]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amssymb}
+\usepackage[locale=DE, separate-uncertainty=true]{siunitx}
+\usepackage{xcolor}
+
+\definecolor{grau}{HTML}{555555}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+
+% --- Hier einfach ausfüllen ---
+\newcommand{\versuchstitel}{[Titel des Versuchs / der Messung]}
+\newcommand{\protokollnr}{[z.\,B. MP-01]}
+\newcommand{\datum}{[TT.MM.JJJJ]}
+
+\begin{document}
+
+% --- Titel ---
+{\LARGE\bfseries Messprotokoll} \hfill {\color{grau} Protokoll-Nr.: \protokollnr} \\[2mm]
+{\large \versuchstitel} \hfill {\color{grau} Datum: \datum} \\[2mm]
+{\color{grau}\rule{\linewidth}{0.5pt}}
+
+% ==============================================================================
+\section{WAS wurde gemessen?}
+% ==============================================================================
+
+\textbf{Bezeichnung des Prüflings / Objekts:} \\
+{[z.\,B. Probe Nr. A-123-xy, Qubit Q0, Motor 4711]}
+
+\textbf{Messgröße:} \\
+{[Was genau wird bestimmt? z.\,B. elektrische Spannung, Drehzahl, pH-Wert, Werte des Qubits]}
+
+\textbf{Sollwert / Erwarteter Wert:} \\
+{[Theoretischer Wert oder Spezifikation zum Vergleich mit dem Ergebnis]}
+
+\textbf{Toleranzen / Grenzwerte:} \\
+{[Akzeptable Minima und Maxima]}
+
+% ==============================================================================
+\section{WIE wurde gemessen?}
+% ==============================================================================
+
+\textbf{Messverfahren / Prüfanweisung:} \\
+{[Verweis auf Norm, Versuchsanleitung, Betriebsanleitung oder interne Verfahrensanweisung]}
+
+\textbf{Verwendete Messmittel:}
+
+\vspace{2mm}
+\begin{tabularx}{\linewidth}{@{} l l X l @{}}
+  \toprule
+  \textbf{Gerät / Typ} & \textbf{Geräte-ID} & \textbf{Messbereich \& Einstellungen} & \textbf{Kalibrierung (letzte / bis)} \\
+  \midrule
+  {[Gerät 1]} & {[ID]} & {[Bereich / Einstellung]} & {[MM/JJJJ -- MM/JJJJ]} \\
+  {[Gerät 2]} & {[ID]} & {[Bereich / Einstellung]} & {[MM/JJJJ -- MM/JJJJ]} \\
+  \bottomrule
+\end{tabularx}
+% Hinweis: Kalibriersiegel-Nummer fällt im QC-Praktikum weg.
+
+% ==============================================================================
+\section{WO und WANN wurde gemessen?}
+% ==============================================================================
+
+\textbf{Datum und Uhrzeit:} \datum, {[HH:MM -- HH:MM Uhr]}
+
+\textbf{Ort:} {[Labor / Raum / Messplatz]}
+
+% Umgebungsbedingungen (fällt im QC-Praktikum weg — bei Bedarf auskommentieren):
+% \textbf{Umgebungsbedingungen:} Temperatur: \qty{22,0}{\celsius}, Luftfeuchtigkeit: \qty{45}{\percent}, Luftdruck: \qty{1013}{\hecto\pascal}
+
+% ==============================================================================
+\section{WER hat gemessen?}
+% ==============================================================================
+
+\textbf{Durchführende Person:} {[Vorname Nachname]} \\[10mm]
+\rule{70mm}{0.4pt} \\
+{\footnotesize\color{grau} Datum, Unterschrift}
+
+\vspace{4mm}
+\textbf{Zweite Person zur Freigabe / Verifikation (optional):} {[Vorname Nachname]} \\[10mm]
+\rule{70mm}{0.4pt} \\
+{\footnotesize\color{grau} Datum, Unterschrift}
+
+% ==============================================================================
+\section{WELCHE Ergebnisse kamen heraus?}
+% ==============================================================================
+% Hinweis: Immer Messunsicherheit und eindeutige physikalische Einheit angeben!
+
+\begin{tabularx}{\linewidth}{@{} c X c c c @{}}
+  \toprule
+  \textbf{Nr.} & \textbf{Messgröße / Messung} & \textbf{Sollwert} & \textbf{Messwert $\pm$ Unsicherheit} & \textbf{Einheit} \\
+  \midrule
+  1 & {[Messung 1]} & {[--]} & {[z.\,B. $23{,}5 \pm 0{,}2$]} & {[\si{\celsius}]} \\
+  2 & {[Messung 2]} & {[--]} & {[--]} & {[--]} \\
+  3 & {[Messung 3]} & {[--]} & {[--]} & {[--]} \\
+  \bottomrule
+\end{tabularx}
+
+% ==============================================================================
+\section{WELCHE Schlussfolgerungen wurden gezogen?}
+% ==============================================================================
+
+\textbf{Bewertung / Ergebnis:} \quad
+$\square$ i.\,O. (Innerhalb der Toleranz) \qquad
+$\square$ n.\,i.\,O. (Außerhalb der Toleranz)
+% Zum Ankreuzen einfach \square durch \boxtimes ersetzen.
+
+\vspace{2mm}
+\textbf{Vergleich Soll- vs. Ist-Wert / Fazit:} \\
+{[Kurze Bewertung des Ergebnisses im Vergleich zum erwarteten Wert]}
+
+\textbf{Bemerkungen / Auffälligkeiten:} \\
+{[Besonderheiten, Störungen, Rauschen, Wiederholungsmessungen, Verunreinigungen usw.]}
+
+\end{document}
